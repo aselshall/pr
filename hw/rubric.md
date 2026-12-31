@@ -89,6 +89,9 @@ This rubric is your guide for developing a high-quality report that meets profes
 
 ### 5. Results
 - Ensure that your results section meets these [requirments](https://guides.lib.uci.edu/c.php?g=334338&p=2249906)
+- Generally, I write the Results and Discussion as one section, and the Conclusions as one section; this is my preferred writing style.
+- Sometimes I add the Study Limitations section as subsection under Results and Discussion and sometimes as separate section or as part of the Conclusions section; it depends. 
+- However, for education purpose  I want you to separate these into at least three sections: Results, Discussion, Conclusions so that you can see the difference between these three.
 
 | **Criterion**                          | **Evaluation**                                                                                                                                           |
 |----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
